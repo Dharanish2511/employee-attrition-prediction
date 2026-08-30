@@ -1,0 +1,68 @@
+{
+  "dataset_rows_after_cleaning_and_deduplication": 8378,
+  "dataset_columns": 37,
+  "train_rows": 6702,
+  "test_rows": 1676,
+  "baseline_results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.6807875894988067,
+      "Precision": 0.2981366459627329,
+      "Recall": 0.6981818181818182,
+      "F1-Score": 0.4178454842219804,
+      "ROC-AUC": 0.7575186555058077
+    },
+    {
+      "Model": "K-Nearest Neighbors",
+      "Accuracy": 0.8514319809069213,
+      "Precision": 0.782608695652174,
+      "Recall": 0.13090909090909092,
+      "F1-Score": 0.22429906542056074,
+      "ROC-AUC": 0.7968373239893582
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.9659904534606205,
+      "Precision": 0.8892857142857142,
+      "Recall": 0.9054545454545454,
+      "F1-Score": 0.8972972972972973,
+      "ROC-AUC": 0.9416637466744533
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.983890214797136,
+      "Precision": 0.996,
+      "Recall": 0.9054545454545454,
+      "F1-Score": 0.9485714285714286,
+      "ROC-AUC": 0.9937239634027643
+    }
+  ],
+  "tuned_random_forest": {
+    "Accuracy": 0.9826968973747017,
+    "Precision": 0.9959677419354839,
+    "Recall": 0.8981818181818182,
+    "F1-Score": 0.9445506692160612,
+    "ROC-AUC": 0.9902692881707871,
+    "CV_F1": 0.8250084434365187
+  },
+  "best_params": {
+    "model__n_estimators": 250,
+    "model__min_samples_leaf": 2,
+    "model__max_features": 0.5,
+    "model__max_depth": 20
+  },
+  "target_mapping": {
+    "Current employee": 0,
+    "Voluntary Resignation": 1
+  },
+  "dropped_columns": [
+    "Attrition",
+    "Attrition_binary",
+    "EmployeeNumber",
+    "Application ID",
+    "EmployeeCount",
+    "Over18",
+    "StandardHours",
+    "Employee Source"
+  ]
+}
